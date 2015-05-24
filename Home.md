@@ -1,5 +1,7 @@
 # Welcome to the Pizza wiki!
 
 ## To do:
-* alternate the pizza picture every minute
-* 
+* fix the picture size/ optimize image according to browser size
+* fix/ replace :winky:
+* (add more images)
+* ...
