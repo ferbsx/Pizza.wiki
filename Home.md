@@ -2,6 +2,6 @@
 
 ## To do:
 * fix the picture size/ optimize image according to browser size
-* fix/ replace :winky:
+* :x: fix/ replace :winky:
 * (add more images)
 * ...
